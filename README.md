@@ -26,4 +26,4 @@ Under development.
 
 ## Author
 
-Developed as a computer vision learning project.
+Developed by Me.
